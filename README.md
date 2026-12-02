@@ -23,6 +23,4 @@ More will come: an example workflow for a product to check and attest
 the documents Securomatic sends it, and other tools for checking
 Securomatic's work.
 
-Securomatic was called autosec until November 2026.
-
 Licensed under the [Apache License 2.0](LICENSE).
